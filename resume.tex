@@ -1,0 +1,102 @@
+% Use custom resume class and tighter margins
+\documentclass{resume}
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+% Name and contact
+\name{Jayachandra Naidu Rajapu}
+\address{+91 6303497076 \\ Hyderabad, India}
+\address{\href{mailto:jayachandranaidurajapu@gmail.com}{jayachandranaidurajapu@gmail.com} \\ \href{https://www.linkedin.com/in/jayachandra-naidu-rajapu/}{linkedin.com/in/jayachandra-naidu-rajapu} \\ \href{https://github.com/rootc-jc}{github.com/rootc-jc}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Experience}
+	\textbf{AMD} \hfill Oct 2025 -- Present\\
+	\textit{SDE I} \hfill Hyderabad
+        \begin{itemize}
+			\item Working on \textbf{Vitis AI ML Compiler}.
+	        \item Profiling and optimizing \textbf{GEMM kernels} to identify performance bottlenecks on AMD GPU architectures.
+	        \item Built a tool to \textbf{extract, benchmark, and compare kernels from ONNX models}, enabling systematic performance analysis across ML workloads.
+        \end{itemize}
+
+	\textbf{Compilers Lab IIT Hyderabad} \hfill Jan 2024 -- Jul 2025\\
+	\textit{Undergrad Research Assistant} \hfill IIT Hyderabad\\
+	\textit{Mentor:} \textbf{Prof. Ramakrishna Upadrasta}
+        \begin{itemize}
+			\item Worked on multiple \textbf{LLVM and MLIR-based compiler projects}, focusing on program analysis, transformations, and optimization pipelines.
+			\item Conducted research on \textbf{polyhedral compilation for ML kernels}, focusing on compile-time scalability and performance trade-offs.
+        \end{itemize}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% SKILLS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Skills}
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+Programming Languages & C++, Python\\
+Compiler Technologies & LLVM, MLIR\\
+\end{tabular}\\
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+{\bf IIT Hyderabad} \hfill {Nov 2021 -- May 2025}\\
+B.Tech, Computer Science \& Engineering\\
+Relevant Coursework: Compilers I \& II, Advanced Compiler Engineering, Advanced Compiler Optimization, Introduction to
+Program Analysis \& Optimizations, Topics in Compiler Optimizations
+\end{rSection}
+
+
+
+%----------------------------------------------------------------------------------------
+% PROJECTS
+%----------------------------------------------------------------------------------------
+
+
+\begin{rSection}{Projects}
+
+\textbf{Scalability of Polyhedral Compilation on ML Kernels}
+\begin{itemize}\itemsep -3pt
+	\item Studied scalability limitations of polyhedral compilation on \textbf{realistic ML workloads}.
+	\item Built an \textbf{over-approximation engine} to reduce polyhedral complexity.
+	\item Tech: \textbf{\textit{isl}}, \textbf{MLIR}, \textbf{Python}, \textbf{C++}
+\end{itemize}
+
+\textbf{Iteration Domain Generator}
+\begin{itemize}\itemsep -3pt
+	\item Developed algorithms for iteration space generation from schedule descriptions for \textbf{ML kernels}.
+	\item Built a tool that enables legality checking and transformation validation through automatic iteration domain generation.
+	\item Tech: \textbf{\textit{isl}}, \textbf{MLIR}, \textbf{Python}, \textbf{C++}
+\end{itemize}
+
+
+
+\textbf{Custom Program Analysis and Transformation Passes with LLVM}
+\begin{itemize}\itemsep -3pt
+	\item Implemented Constant Propagation Analysis, Alias Analysis, Arithmetic Intensity Counter, Footprint Analysis,
+Loop Reversal and other passes in LLVM.
+	\item Tech: \textbf{LLVM}, \textbf{C++}
+\end{itemize}
+\end{rSection}
+
+
+
+%----------------------------------------------------------------------------------------
+% ScHOLASTIC ACHIEVEMENTS - SECTION TO BE REMOVED SOON
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{Scholastic Achievements}
+% \begin{itemize}
+% 	\item Secured All India Rank 1534 in JEE (Advanced) 2021
+% 	\item Secured All India Rank 2158 in JEE (Main) 2021
+% 	\item Secured All India Rank 192 in EAMCET 2021
+% \end{itemize}
+% \end{rSection}
+
+\end{document}
